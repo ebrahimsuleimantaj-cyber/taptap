@@ -1,0 +1,7 @@
+{
+  "name": "Taptap - AI Music Studio",
+  "description": "Taptap is a next-generation AI music creation platform. Generate high-fidelity songs, lyrics, and cover art in seconds.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
